@@ -1,5 +1,4 @@
 import express from "express";
-import db from "./db.js";
 import booksRouter from "./routes/books.js";
 
 const app = express();
